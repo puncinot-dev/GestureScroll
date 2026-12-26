@@ -1,0 +1,9 @@
+{
+  "hotkey": "ctrl+alt+s",
+  "pause_hotkey": "ctrl+alt+p",
+  "camera_index": 0,
+  "hand": "right",
+  "show_dot": true,
+  "log_level": "info",
+  "detection_confidence": 0.3
+}

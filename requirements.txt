@@ -1,0 +1,4 @@
+# mediapipe is pinned on purpose: 0.10.21 is the version checked to make no network connections
+mediapipe==0.10.21
+pystray==0.19.5
+Pillow==13.0.0
